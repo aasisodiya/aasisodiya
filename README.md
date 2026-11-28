@@ -18,6 +18,7 @@
 
 ## Certifications
 
+[![Information Security Associate](https://img.shields.io/badge/Microsoft_Certified-Information_Security_Associate_(SC--401)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/?practice-assessment-type=certification)
 [![Azure Data Engineer Associate](https://img.shields.io/badge/Microsoft_Certified-Azure_Data_Engineer_Associate_(DP--203)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/credentials/certifications/azure-data-engineer/)
 [![Azure Data Fundamentals](https://img.shields.io/badge/Microsoft_Certified-Azure_Data_Fundamentals_(DP--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/credentials/certifications/azure-data-fundamentals/)
 
@@ -25,6 +26,7 @@
 
 | Project | Description |
 | --- | --- |
+| 🔧 **[DevKitHub](https://devkithub.netlify.app/)** | Browser-based utility suite offering lightweight data tools |
 | 💊 **[Pharm-Edu](https://pharm-edu.xyz/)** | A study platform for B.Pharm students with notes, MCQs, previous-year questions, flashcards, a patient simulator and discussion forums. Students can track progress with streaks, badges, leaderboards and activity heatmaps. |
 | 😊 **[Emotion Tracker](https://emotrackr.netlify.app/)** | A daily mood and habit check-in app that shows your entries on a monthly emoji calendar and a year-long contribution graph. Your data stays on your device by default. |
 | 🥄 **[BabySpoon](https://babyspoon.netlify.app/)** | A baby care companion app for planning meals, tracking hydration and following your baby's growth. |
